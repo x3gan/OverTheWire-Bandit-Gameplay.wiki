@@ -28,3 +28,8 @@
 
 # Level 14 -> 15
 - telnet -l [user] [host] [port]
+
+# Level 15 -> 16
+- openssl - toolkit/wrapper
+- s_client - what to do/act like what
+- combine - analyzes the connection
