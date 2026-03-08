@@ -22,3 +22,6 @@
 # Level 12 -> 13
 - xxd -reverses hexdump
 - gunzip -d, bunzip2 -d, tar -xvf
+
+# Level 13 -> 14
+- chmod for ssh private key!!
