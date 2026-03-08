@@ -1,7 +1,7 @@
 # Level 0
 ssh user@host -p [port]
 
-# Level 0 -> 1
-cat [filename]
-
-# Level 1 -> 2
+# Level 4 -> 5
+cat * doesn't work bc when it expands the name list it gets stuck on -.
+cat ./* dumps everything so can't clearly separate files.
+head ./*
