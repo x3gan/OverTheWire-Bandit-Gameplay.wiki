@@ -36,3 +36,6 @@
 
 # Level 16 -> 17
 - stubborn connection? -ign_eof = 'over'
+
+# Level 18 -> 19
+- ssh ... 'ls'
