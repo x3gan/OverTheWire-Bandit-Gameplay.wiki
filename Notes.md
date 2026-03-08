@@ -33,3 +33,6 @@
 - openssl - toolkit/wrapper
 - s_client - what to do/act like what
 - combine - analyzes the connection
+
+# Level 16 -> 17
+- stubborn connection? -ign_eof = 'over'
