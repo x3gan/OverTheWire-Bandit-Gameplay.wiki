@@ -42,3 +42,6 @@
 
 # Level 19 -> 20
 - setuid - run command as another user
+
+# Level 20 -> 21
+- We have a 'client', we need a 'server'.
