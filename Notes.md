@@ -18,3 +18,7 @@
 
 # Level 11 -> 12
 - N-M
+
+# Level 12 -> 13
+- xxd -reverses hexdump
+- gunzip -d, bunzip2 -d, tar -xvf
