@@ -39,3 +39,6 @@
 
 # Level 18 -> 19
 - ssh ... 'ls'
+
+# Level 19 -> 20
+- setuid - run command as another user
