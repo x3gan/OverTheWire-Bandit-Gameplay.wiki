@@ -1,7 +1,20 @@
 # Level 0
-ssh user@host -p [port]
+- ssh user@host -p [port]
 
 # Level 4 -> 5
-cat * doesn't work bc when it expands the name list it gets stuck on -.
-cat ./* dumps everything so can't clearly separate files.
-head ./*
+- cat * doesn't work bc when it expands the name list it gets stuck on -.
+- cat ./* dumps everything so can't clearly separate files.
+- head ./*
+
+# Level 5 -> 6
+- -size Nc - byte
+- \\! -[option] - negates, but you have to escape bc it's a special character.
+
+# Level 6 -> 7
+- 2>/dev/null/
+
+# Level 8 -> 9
+- sort [file] | uniq -u
+
+# Level 11 -> 12
+- N-M
