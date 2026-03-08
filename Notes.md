@@ -25,3 +25,6 @@
 
 # Level 13 -> 14
 - chmod for ssh private key!!
+
+# Level 14 -> 15
+- telnet -l [user] [host] [port]
